@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+        // Habilita el soporte para sintaxis JSX/React
+        "jsx": "react",
+        // Usa la resolución de módulos moderna (Node.js)
+        "moduleResolution": "node",
+        // Permite módulos ES6 (import/export) en archivos de JavaScript
+        "module": "esnext",
+        // Configura el entorno de ejecución
+        "target": "es2020",
+        // Permite importar módulos que usan export default como si fueran un solo objeto (por ejemplo, import React from 'react')
+        "allowSyntheticDefaultImports": true,
+        // Configura los alias de ruta si usas rutas absolutas (opcional, pero buena práctica)
+        "baseUrl": ".",
+        "paths": {
+            // Alias específicos para tu estructura de carpetas
+            "@components/*": ["./src/components/*"], 
+            "@pages/*": ["./src/pages/*"], 
+            // Alias general
+            "@/*": ["./src/*"] 
+        }
+    },
+    // Le dice a VS Code que ignore las carpetas que no contienen definiciones importantes
+    "exclude": [
+        "node_modules",
+        "dist"
+    ],
+    // Le dice a VS Code dónde encontrar el código fuente
+    "include": [
+        "src/**/*"
+    ]
+}

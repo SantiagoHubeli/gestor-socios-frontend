@@ -1,0 +1,84 @@
+
+.navbar-superior {
+  grid-area: nav;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  background-color: #343a40;
+  color: #f8f9fa;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  height: 60px;
+}
+
+.nav-links {
+  display: flex;
+  height: 100%;
+}
+
+/* Estilos para los Títulos (SOCIOS, DEPORTES) */
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  color: #f8f9fa;
+  text-decoration: none;
+  font-weight: 600;
+  height: 100%;
+  border-bottom: 3px solid transparent; 
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* ESTILOS DEL MENÚ DESPLEGABLE */
+
+.nav-item-dropdown {
+  position: relative; 
+  display: flex;
+  height: 100%;
+}
+
+.dropdown-menu {
+  display: none; 
+  position: absolute;
+  top: 100%; 
+  left: 0;
+  background-color: #343a40; 
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 4px 4px;
+  z-index: 1001; 
+  padding: 8px 0;
+}
+
+
+.nav-item-dropdown:hover .dropdown-menu {
+  display: block; 
+}
+
+
+.dropdown-item {
+  display: block;
+  padding: 12px 20px;
+  color: #f8f9fa;
+  text-decoration: none;
+  font-size: 15px;
+  white-space: nowrap; 
+}
+
+
+.dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.dropdown-item.dropdown-active {
+  background-color: #0d6efd; /* Azul */
+  font-weight: bold;
+}
+
+
+.nav-item.nav-active {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-bottom-color: #0d6efd; /* Borde azul */
+}
